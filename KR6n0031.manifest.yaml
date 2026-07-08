@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6n0031/v1
+canonical_location: https://kanripo.org/bkk/KR6n0031/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6n0031_001.yaml, hash: 'sha256:dee00fab5531a37f606947358e58904c87c8f5726e4f80f04af6847cd2630d2f'}
+  - {seq: 2, filename: KR6n0031_002.yaml, hash: 'sha256:46a0ff3d81112914ed7aed12ca96c9bece22dfa091cf77961e26951ab187bd1d'}
+  - {seq: 3, filename: KR6n0031_003.yaml, hash: 'sha256:7b0f96cb9bb78f766a0e1b899e7af388caa51b577546dd8801af7e0e468a1f26'}
+  - {seq: 4, filename: KR6n0031_004.yaml, hash: 'sha256:6385e6317a4f030f3efff92317a52012fa28514bfaf7f129e71b5e2ce53cd08f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0031_001.markers.yaml, hash: 'sha256:e62e4c8a9ac78cb44153dc14c382bbadddf4722703ed197e53297de486642714'}
+  - {seq: 2, role: markers, filename: assets/KR6n0031_002.markers.yaml, hash: 'sha256:8cd05212d13ebfe985478c41859188c91878656c0dafb63751ae906522800740'}
+  - {seq: 3, role: markers, filename: assets/KR6n0031_003.markers.yaml, hash: 'sha256:b89d3243c0d37054f3aced266ce8f1e896151a62e984144e4317f73108b67137'}
+  - {seq: 4, role: markers, filename: assets/KR6n0031_004.markers.yaml, hash: 'sha256:43ded8898a31a3c734fd1b9f9c52268405c0490cd16ace93ffdb04d6592074f0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 25783
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 23177
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 28530
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 28766
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0031_T_004-0382a15.h.4
+    span:
+    - body
+    - 0
+    - 28766
+  label: 唯識義燈増明記卷第四
+  type: section
+  level: 2
+metadata:
+  title: 唯識義燈増明記
+  identifiers:
+    krp: KR6n0031
+    canon: T
+    vol: '65'
+    'no': '2261'
+  tags:
+    kr-categories: KR6n
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0031.xml
+  edition:
+    short: bkk
+hash: sha256:aabc0f4a7f5a2a7e4edc4fd70a83bb0e286eec026862f0a6ba0670d30dc16ec5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

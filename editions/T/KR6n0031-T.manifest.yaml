@@ -1,0 +1,82 @@
+canonical_identifier: bkk:krp/KR6n0031/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0031/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6n0031_001-T.yaml, hash: 'sha256:92cc012063a8abd408aea8041bef5e7204c2fd77810b6578fc67aaf80cbb7a6c'}
+  - {seq: 2, filename: KR6n0031_002-T.yaml, hash: 'sha256:c40eaeb6e2e7af1bc16e2cf9e6446d2b23e4911dca96d3772b35c404b2a9aeeb'}
+  - {seq: 3, filename: KR6n0031_003-T.yaml, hash: 'sha256:b7d454fab4c9e22e76935867ce683d24d477266605978d5c328d6b6438883fd9'}
+  - {seq: 4, filename: KR6n0031_004-T.yaml, hash: 'sha256:bd8324b43272571d7b316073c4be2993138d878d51d1fd2da23fcc4fb0936742'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0031_001-T.markers.yaml, hash: 'sha256:ab876b045fc369ae86d99a93fed9599cad296f5cf9353a0ee288212d35185572'}
+  - {seq: 2, role: markers, filename: assets/KR6n0031_002-T.markers.yaml, hash: 'sha256:4e34f941f58fbbf02678f26732f147a915879f4d3c42be11518ff2782a6e3108'}
+  - {seq: 3, role: markers, filename: assets/KR6n0031_003-T.markers.yaml, hash: 'sha256:2484b737c7b3875fbaa7d37a09a4192ecfb8db6f9556658802fe061c412e7fc9'}
+  - {seq: 4, role: markers, filename: assets/KR6n0031_004-T.markers.yaml, hash: 'sha256:1223974a16612d595156b34a898e69301a8ec8d7a1db62687d705b75266dca08'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 25783
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 23177
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 28530
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 28766
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0031_T_004-0382a15.h.4
+    span:
+    - body
+    - 0
+    - 28766
+  label: 唯識義燈増明記卷第四
+  type: section
+  level: 2
+metadata:
+  title: 唯識義燈増明記
+  identifiers:
+    krp: KR6n0031
+    canon: T
+    vol: '65'
+    'no': '2261'
+  tags:
+    kr-categories: KR6n
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0031.xml
+  edition:
+    short: T
+hash: sha256:5ecfd51818bf9c4db2ca957ccf40061ec4696468e810e52c54419d072241d94e
